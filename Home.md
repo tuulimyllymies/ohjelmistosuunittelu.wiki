@@ -14,7 +14,7 @@ Tämä on harjoitustyön etusivu
 
 * Nimimerkki
 * Versionumero X.Y.Z
-* [Linkki vaatimusmäärittelyyn](vaatimusmäärittely.md)
+* [Linkki vaatimusmäärittelyyn](vaatimusmäärittely)
 * [dogesivu](doge)
 
 
