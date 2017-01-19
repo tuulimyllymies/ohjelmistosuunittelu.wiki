@@ -12,7 +12,7 @@ Tämä on harjoitustyön etusivu
 
 ### Tiedot
 
-* Nimimerkki
+* Tuulimyllymies
 * Versionumero X.Y.Z
 * [Linkki vaatimusmäärittelyyn](vaatimusmäärittely)
 * [dogesivu](doge)
